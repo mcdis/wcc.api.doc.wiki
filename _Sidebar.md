@@ -1,2 +1,2 @@
 * [Сервисы](Сервисы)
-  * [MCDis.Player.Presenter](Сервисы.MCDIS.PLAYER.PRESENTER)
+  * [MCDis.Player.Presenter](Сервисы.MCDis.Player.Presenter)
